@@ -1,7 +1,9 @@
 <!-- ==================== HERO BANNER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:6b0000,100:ea0102&height=240&section=header&text=ZENFIRDAUS&fontSize=75&fontColor=F7180C&fontAlignY=40&desc=Designer%20%26%20Developer%20%7C%20Web%20%26%20Backend%20Enthusiast&descSize=18&descAlignY=62&descColor=FFFFFF&animation=fadeIn" alt="ZENFIRDAUS Banner" />
+  <img width="100%" src="./assets/banner.png" alt="ZENFIRDAUS Banner" />
 </div>
+
+<br/>
 
 <!-- ==================== SOCIALS BAR ==================== -->
 <div align="center">
@@ -34,7 +36,7 @@
 <table>
   <tr>
     <td width="35%" align="center">
-      <img src="https://github.com/ZenFirdaus.png" width="220" alt="ZenFirdaus Avatar" style="border-radius: 12px;" />
+      <img src="./assets/dragon-egg.png" width="220" alt="Dragon Egg" />
     </td>
     <td width="65%" valign="top">
       <h3>Hey! I’m Zen</h3>
@@ -58,14 +60,22 @@
 <h2 align="center">Popular Repositories</h2>
 <hr/>
 
-<h3>Top Projects</h3>
-
-<div align="center">
-  <!-- Ganti nama_repo_1 dan nama_repo_2 dengan nama repository kamu di GitHub -->
-  <a href="https://github.com/ZenFirdaus">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=ZenFirdaus&theme=dark&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="Pinned Repo 1" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <h3>Top Projects</h3>
+      <p>
+        <!-- Ganti repo=ZenFirdaus dengan nama repository proyek terbaikmu -->
+        <a href="https://github.com/ZenFirdaus">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=ZenFirdaus&theme=dark&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="Top Project" />
+        </a>
+      </p>
+    </td>
+    <td width="35%" align="center">
+      <img src="./assets/fire.png" width="200" alt="Dragon Fire" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
