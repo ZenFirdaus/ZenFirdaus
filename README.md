@@ -1,6 +1,6 @@
 <!-- ==================== HERO BANNER ==================== -->
 <div align="center">
-  <img width="100%" src="./assets/banner.png" alt="ZENFIRDAUS Banner" />
+  <img width="100%" src="./assets/banner_naga.png" alt="ZENFIRDAUS Banner" />
 </div>
 
 <br/>
@@ -36,20 +36,13 @@
 <table>
   <tr>
     <td width="35%" align="center">
-      <img src="./assets/dragon-egg.png" width="220" alt="Dragon Egg" />
+      <img src="./assets/telur_naga.png" width="220" alt="Dragon Egg" />
     </td>
     <td width="65%" valign="top">
       <h3>Hey! I’m Zen</h3>
       <p>
         I'm <strong>Muhammad Zain Aulia Firdaus</strong>, a designer and developer driven by curiosity, creativity, and technology. Currently building structured web applications and improving my backend foundations.
       </p>
-      <ul>
-        <li>🔭 Open to collaborating with developers who value growth and clean architecture.</li>
-        <li>🤝 Looking to deepen my understanding of system design and real development workflows.</li>
-        <li>🌱 Learning by doing and practicing every day.</li>
-        <li>💬 Ask me about websites, debugging struggles, and leveling up as a developer.</li>
-        <li>⚡ <em>Fun fact: I don’t just want my code to work, I want to understand why it works.</em></li>
-      </ul>
     </td>
   </tr>
 </table>
@@ -72,7 +65,7 @@
       </p>
     </td>
     <td width="35%" align="center">
-      <img src="./assets/fire.png" width="200" alt="Dragon Fire" />
+      <img src="./assets/api.png" width="200" alt="Dragon Fire" />
     </td>
   </tr>
 </table>
