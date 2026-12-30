@@ -21,10 +21,10 @@
   <tr>
     <td width="70%" valign="top">
       <h3>Top Projects</h3>
-      <a href="https://github.com/ZenFirdaus/Portofolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=Portofolio&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="Portofolio" /></a>
-      <a href="https://github.com/ZenFirdaus/SKPP-Website-Laravel"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=SKPP-Website-Laravel&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="SKPP-Website-Laravel" /></a>
-      <a href="https://github.com/ZenFirdaus/forza-gym"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=forza-gym&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="forza-gym" /></a>
-      <a href="https://github.com/ZenFirdaus/CineMatch"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ZenFirdaus&repo=CineMatch&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="CineMatch" /></a>
+      <a href="https://github.com/ZenFirdaus/Portofolio"><img width="49%" src="./profile/pin-Portofolio.svg" alt="Portofolio" /></a>
+      <a href="https://github.com/ZenFirdaus/SKPP-Website-Laravel"><img width="49%" src="./profile/pin-SKPP-Website-Laravel.svg" alt="SKPP-Website-Laravel" /></a>
+      <a href="https://github.com/ZenFirdaus/forza-gym"><img width="49%" src="./profile/pin-forza-gym.svg" alt="forza-gym" /></a>
+      <a href="https://github.com/ZenFirdaus/CineMatch"><img width="49%" src="./profile/pin-CineMatch.svg" alt="CineMatch" /></a>
     </td>
     <td width="30%" align="center">
       <img src="./.github/assets/fire.svg" width="100%" alt="Dragon fire" />
@@ -38,14 +38,14 @@
 <img src="./.github/assets/h-stats.svg" width="100%" alt="Github Stats" />
 
 <div align="center">
-  <img width="62%" src="https://nirzak-streak-stats.vercel.app/?user=ZenFirdaus&background=2D2B2D&hide_border=true&stroke=777777&ring=F7180C&fire=EA0102&sideNums=F7180C&currStreakNum=FFFFFF&sideLabels=FFFFFF&currStreakLabel=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
+  <img width="62%" src="https://streak-stats.demolab.com?user=ZenFirdaus&background=2D2B2D&hide_border=true&stroke=777777&ring=F7180C&fire=EA0102&sideNums=F7180C&currStreakNum=FFFFFF&sideLabels=FFFFFF&currStreakLabel=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ZenFirdaus&show_icons=true&include_all_commits=true&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZenFirdaus&layout=compact&bg_color=101010&title_color=F7180C&icon_color=EA0102&text_color=FFFFFF&border_color=2a2a2a" alt="Top Languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
 
 <br/>
